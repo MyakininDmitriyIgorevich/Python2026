@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "title": "Реализовать калькулятор выражений",
+        "category": "Алгоритмы",
+        "amount": 10,
+        "completed": false
+    },
+    {
+        "id": 2,
+        "title": "Написать сортировку слиянием",
+        "category": "Алгоритмы",
+        "amount": 15,
+        "completed": true
+    },
+    {
+        "id": 3,
+        "title": "Создать REST API",
+        "category": "Веб-разработка",
+        "amount": 20,
+        "completed": false
+    },
+    {
+        "id": 4,
+        "title": "Написать модульные тесты",
+        "category": "Тестирование",
+        "amount": 5,
+        "completed": true
+    }
+]
